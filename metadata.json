@@ -1,0 +1,5 @@
+{
+  "name": "Universal FAQ Chatbot",
+  "description": "A responsive FAQ chatbot powered by Gemini, designed to work seamlessly across all platforms.",
+  "requestFramePermissions": []
+}
